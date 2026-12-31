@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#072f2b">
+<meta name="description" content="Explore wedding, birthday and corporate event planning with Royal Event. Share your occasion and venue details on WhatsApp.">
+<title>Royal Event | Event Planning</title>
+<style>
+:root { color-scheme:light; --pine:#072f2b; --paper:#fffaf1; --gold:#f1ce88; --ink:#103d36; }
+* {box-sizing:border-box}
+body {margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+header,main,footer {padding-inline:clamp(1.25rem,6vw,7rem)}
+header {min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+a {color:inherit;text-underline-offset:.25em}
+.brand,h1,h2,h3 {font-family:Georgia,serif;font-weight:400}
+.brand {font-size:1.6rem;text-decoration:none}
+nav {display:flex;align-items:center;gap:clamp(.8rem,3vw,3rem);font-size:.9rem}
+main {padding-bottom:4rem}
+.hero {
+  position:relative; isolation:isolate; overflow:hidden; text-align:center;
+  padding:clamp(4rem,6vw,7rem) 1.25rem;
+  background:radial-gradient(ellipse at top,#226052,var(--pine) 75%);
+  color:var(--paper); outline:1px solid #f1ce8870; outline-offset:-12px;
+}
+.hero::before,.hero::after {
+  content:""; position:absolute; z-index:-1; top:50%; width:44%; aspect-ratio:2/3;
+  border:1px solid #f1ce8866; border-radius:50%; transform:translateY(-50%);
+  box-shadow:0 0 0 12px var(--pine),0 0 0 13px #f1ce8844,0 0 0 32px var(--pine),0 0 0 33px #f1ce8833;
+}
+.hero::before {right:84%}
+.hero::after {left:84%}
+h1 {font-size:min(16vw,15rem);line-height:.9;letter-spacing:-.045em;margin:0}
+h1 span {display:flex;align-items:center;justify-content:center;gap:.4em;font-size:.59em;font-style:italic;color:var(--gold)}
+h1 span::before,h1 span::after {content:"";width:1em;height:1px;background:currentColor}
+.hero p {max-width:min(42ch,48vw);color:#e5eee8;margin:1.8rem auto}
+.btn {display:inline-block;padding:.85rem 1.3rem;background:var(--gold);color:var(--pine);border-radius:2rem;text-decoration:none;font-weight:650}
+.btn:hover {background:#ffe4ae}
+.whatsapp {
+  position:fixed; right:clamp(1rem,2vw,2rem); bottom:calc(1rem + env(safe-area-inset-bottom));
+  z-index:5; display:grid; place-items:center; width:58px; height:58px;
+  background:#098a4c; color:white; border:2px solid white; border-radius:50%;
+  box-shadow:0 5px 18px #072f2b40;
+}
+.whatsapp:hover {background:#066c3b}
+h2 {font-size:clamp(2rem,4vw,3.5rem);line-height:1.1;margin:0 0 1.6rem;letter-spacing:-.04em}
+.services {padding-block:clamp(3rem,6vw,6rem)}
+.grid {display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+article {border-top:1px solid #bb9f85;padding-top:1.15rem}
+h3 {font-size:1.6rem;margin:0}
+article p {color:#475f59;margin:.6rem 0 1rem;max-width:36ch}
+article a {font-weight:600;font-size:.93rem}
+.contact {padding:clamp(1.5rem,4vw,4rem);background:#e1ede5;border-radius:4px}
+.contact p {max-width:56ch}
+.contact .btn {background:var(--pine);color:white}
+footer {padding-bottom:6rem;color:#475f59;font-size:.9rem}
+a:focus-visible {outline:3px solid #b67428;outline-offset:4px}
+@media(max-width:700px){.hero::before,.hero::after{display:none}.hero p{max-width:36ch}.btn{font-size:.9rem}.brand{font-size:1.3rem}.grid{grid-template-columns:1fr;gap:1.4rem}header{min-height:68px}.hero{padding-block:4rem}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#home">Royal Event</a>
+<nav aria-label="Main navigation"><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="home">
+<section class="hero" aria-labelledby="hero-title">
+<div>
+<h1 id="hero-title">ROYAL <span>event</span></h1>
+<p>From the first welcome to the final toast, Royal Event helps you plan weddings, birthdays and corporate gatherings.</p>
+<a class="btn" href="https://wa.me/918235570955?text=I%20Want%20to%20Know%20more..">Discuss my event on WhatsApp ↗</a>
+</div>
+
+</section>
+<section class="services" id="services" aria-labelledby="services-title">
+<h2 id="services-title">What are you planning?</h2>
+<div class="grid">
+<article><h3>Weddings</h3><p>Bring the ceremony, guest welcome and reception together with a plan for each function.</p>
+<a href="https://wa.me/918235570955?text=I%20Want%20to%20Know%20more..">Discuss a wedding ↗</a></article>
+<article><h3>Birthdays</h3><p>Start with a theme, then shape the décor, cake moment and activities around your guests.</p>
+<a href="https://wa.me/918235570955?text=I%20Want%20to%20Know%20more..">Discuss a birthday ↗</a></article>
+<article><h3>Corporate events</h3><p>Plan the seating, speaker schedule and guest check-in for your next team or client gathering.</p>
+<a href="https://wa.me/918235570955?text=I%20Want%20to%20Know%20more..">Discuss a corporate event ↗</a></article>
+</div>
+</section>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title">Tell us about your occasion.</h2>
+<p>Share your event date, city and approximate guest count. If you're still choosing a venue, start with the occasion you have in mind.</p>
+<a class="btn" href="https://wa.me/918235570955?text=I%20Want%20to%20Know%20more..">WhatsApp +91 82355 70955 ↗</a>
+</section>
+</main>
+<footer>Royal Event · Event planning &amp; coordination</footer>
+<a class="whatsapp" aria-label="Chat with Royal Event on WhatsApp" href="https://wa.me/918235570955?text=I%20Want%20to%20Know%20more.." target="_blank" rel="noopener noreferrer">
+  <svg aria-hidden="true" width="34" height="34" viewBox="0 0 32 32" fill="currentColor">
+    <path fill="none" stroke="currentColor" stroke-width="2.2" d="M5 22.6A13 13 0 1 1 9.5 27L3 29Z"/>
+    <path d="M10 9Q12 8 13 10L14 13Q14 14 12.5 15.5Q14 18.5 17.5 20L19.5 17.8Q20 17.4 23.5 19.3Q24.5 20 23.2 22.2Q21 25 15 21.5Q10 18.5 8.8 13Q8.3 10.5 10 9Z"/>
+  </svg>
+</a>
+</body></html>
